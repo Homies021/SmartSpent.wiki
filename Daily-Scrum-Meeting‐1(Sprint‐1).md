@@ -1,4 +1,5 @@
 ### Location: Classroom
+### Meeting Time: 10 mins
 Topic: SDS <br>
 Tushar- E-R,Class Diagram (Completed) <br>
 Wasit - E-R,Class Diagram, Activity Diagram (Completed) <br>

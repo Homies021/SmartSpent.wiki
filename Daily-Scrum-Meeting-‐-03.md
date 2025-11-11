@@ -9,5 +9,5 @@ Discussed About - </br>
 
 Achieved - </br>
 1. Test case design done. </br>
-2. half work finished for Dashboard. </br>
+2. Half work finished for Dashboard. </br>
 3. Problem solved for AsyncStorage. </br>
